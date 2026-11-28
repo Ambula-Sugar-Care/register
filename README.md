@@ -34,7 +34,7 @@ apps-script/Code.gs   ← paste into the Google Sheet's Apps Script
 
 ## What the sheet records
 
-One row per registration: date/time (IST), reference (e.g. `ASC-261128-K3QZ`), patient name, mobile (WhatsApp), age group, city/town, health status, how long managing, current medicines, recent sugar/HbA1c report, links to uploaded documents, services wanted, consent, a **Status** column (starts as `New`) and an empty **Notes** column for the team.
+One row per registration: date/time (IST), reference (e.g. `ASC-261128-K3QZ`), patient name, mobile (WhatsApp), age group, city/town, health status, how long managing, current medicines, recent sugar/HbA1c report, links to uploaded documents, services wanted, where they heard about us (with their own text when they pick "Other"), consent, a **Status** column (starts as `New`) and an empty **Notes** column for the team.
 
 ## Notes
 

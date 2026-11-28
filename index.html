@@ -147,6 +147,8 @@ button.submit[disabled]{opacity:.6;cursor:progress}
 .status.error{color:var(--danger)}
 
 [hidden]{display:none!important}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#sourceOtherWrap{margin-top:2px}
 .done{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:32px 24px;display:flex;flex-direction:column;gap:12px;text-align:center;align-items:center}
 .done .tick{width:54px;height:54px;border-radius:50%;background:#D1FAE5;display:grid;place-items:center;color:var(--ok)}
 .done h2{font-size:24px;font-weight:800}
@@ -276,12 +278,17 @@ footer .wa-btn:hover{background:#168F44}
       <div class="field"><span class="lbl" id="services-l"><span class="qn">10.</span> Which of the following services would be most beneficial for you?</span>
         <span class="hint">Select all that apply.</span>
         <div class="choices stack" role="group" aria-labelledby="services-l" id="services"></div></div>
+      <div class="field"><span class="lbl" id="source-l"><span class="qn">11.</span> How did you hear about Ambula Sugar Care?</span>
+        <div class="choices" role="radiogroup" aria-labelledby="source-l" id="source"></div>
+        <div id="sourceOtherWrap" hidden><label for="sourceOther" class="sr-only">Please tell us where you heard about us</label>
+          <input type="text" id="sourceOther" name="sourceOther" maxlength="100" placeholder="Please write where you heard about us"></div>
+        <span class="err"></span></div>
     </fieldset>
 
     <fieldset>
       <legend><span class="n">5</span>Consent &amp; authorisation</legend>
       <div class="field">
-        <span class="lbl req"><span class="qn">11.</span> Consent &amp; authorisation</span>
+        <span class="lbl req"><span class="qn">12.</span> Consent &amp; authorisation</span>
         <label class="decl"><input type="checkbox" id="consent" name="consent" required>
           <span><span>I voluntarily agree to share my contact details and the medical documents provided in this form with Ambula Healthcare Pvt Ltd for the purpose of understanding my healthcare requirements and facilitating enrolment in Ambula Sugar Care. I authorise Ambula's team to contact me through phone calls or WhatsApp regarding the programme.</span>
           <span>I understand that submitting this form is free of cost and does not constitute paid enrolment or a medical consultation.</span></span></label>
@@ -324,14 +331,24 @@ const OPTIONS = {
   duration: { type:"radio", list:["Recently diagnosed (Less than 1 year)","1–3 years","3–5 years","More than 5 years"] },
   medicines: { type:"checkbox", list:["Diabetes tablets","Insulin injections","Blood Pressure medicines","Cholesterol medicines","Other regular medicines","Currently not taking any medicines"] },
   recentReport: { type:"radio", list:["Yes, tested within the last 3 months","Yes, tested within the last 6 months","Yes, but more than 6 months ago","No, I need help getting tested"] },
-  services: { type:"checkbox", list:["Regular consultation with a Diabetologist","Weekly personalised diet and nutrition guidance","Diabetes medicines","BP and Cholesterol medicines","Regular health monitoring and follow-ups","Guidance on exercise, lifestyle and weight management","Comprehensive support for managing Diabetes"] }
+  services: { type:"checkbox", list:["Regular consultation with a Diabetologist","Weekly personalised diet and nutrition guidance","Diabetes medicines","BP and Cholesterol medicines","Regular health monitoring and follow-ups","Guidance on exercise, lifestyle and weight management","Comprehensive support for managing Diabetes"] },
+  source: { type:"radio", list:["WhatsApp","Facebook / Instagram","YouTube","Doctor / Clinic","Friend / Family","Ambula team / Health camp","Newspaper / Poster","Other (please write)"] }
 };
+const SOURCE_OTHER = "Other (please write)";
 for (const [name, {type, list}] of Object.entries(OPTIONS)) {
   document.getElementById(name).innerHTML = list.map((s,i) =>
     `<label class="choice"><input type="${type}" name="${name}" id="${name}-${i}" value="${s}"><span>${s}</span></label>`).join("");
 }
 
 const form = document.getElementById("app");
+
+/* "Other" in question 11 shows a box to write the answer. */
+const sourceOtherWrap = document.getElementById("sourceOtherWrap");
+form.querySelectorAll('input[name="source"]').forEach(r => r.addEventListener("change", () => {
+  sourceOtherWrap.hidden = r.value !== SOURCE_OTHER;
+  if (!sourceOtherWrap.hidden) form.sourceOther.focus();
+  else setErr(form.sourceOther, "");
+}));
 
 /* "Currently not taking any medicines" clears the other medicine boxes, and the other way round. */
 const NONE_MED = "Currently not taking any medicines";
@@ -384,6 +401,7 @@ function validate(){
   const m = form.mobile.value;
   flag(form.mobile, !m ? "Please enter a mobile number." : /^[6-9]\d{9}$/.test(m) ? "" : "Enter a valid 10-digit mobile number.");
   flag(form.city, form.city.value.trim() ? "" : "Please enter your city or town.");
+  if (!sourceOtherWrap.hidden) flag(form.sourceOther, form.sourceOther.value.trim() ? "" : "Please write where you heard about us.");
   if(!form.consent.checked){ setNamedErr("consent","Please tick this box to register."); form.consent.closest(".field").classList.add("bad"); first = first || form.consent; }
   else clearErr("consent");
   if(first){ first.scrollIntoView({behavior:"smooth", block:"center"}); first.focus({preventScroll:true}); }
@@ -427,6 +445,7 @@ form.addEventListener("submit", async e => {
     medicines: fd.getAll("medicines").join(", "),
     recentReport: t("recentReport"),
     services: fd.getAll("services").join(", "),
+    source: t("source") === SOURCE_OTHER ? "Other: " + t("sourceOther") : t("source"),
     consent: form.consent.checked ? "Yes" : "No"
   };
   try{

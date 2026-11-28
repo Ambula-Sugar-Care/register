@@ -24,6 +24,7 @@ const COLUMNS = [
   ['Recent Sugar / HbA1c Report', 'recentReport'],
   ['Documents', 'docLinks'],
   ['Services Wanted', 'services'],
+  ['Heard About Us From', 'source'],
   ['Consent', 'consent'],
   ['Status', 'status'],
   ['Notes', 'notes']
@@ -62,9 +63,12 @@ function doPost(e) {
     data.docLinks = links.join('\n');
 
     const sheet = getSheet_();
-    // Prefix with ' so phone numbers and values starting with = are stored as text.
-    const row = COLUMNS.map(([, key]) => {
-      const v = data[key] == null ? '' : String(data[key]);
+    // Write each value under its header name, so columns can be added or moved in the sheet.
+    const headers = sheet.getRange(1, 1, 1, sheet.getLastColumn()).getValues()[0].map(String);
+    const row = headers.map(h => {
+      const col = COLUMNS.find(([name]) => name === h);
+      const v = !col || data[col[1]] == null ? '' : String(data[col[1]]);
+      // Prefix with ' so phone numbers and values starting with = are stored as text.
       return /^[=+\-@]|^\d{10}$/.test(v) ? "'" + v : v;
     });
     sheet.appendRow(row);
@@ -91,6 +95,15 @@ function getSheet_() {
     sheet.setFrozenRows(1);
     sheet.getRange('K:K').setWrap(true);
   }
+  // Add any column that is missing from an older sheet (e.g. "Heard About Us From") at the end.
+  const have = sheet.getRange(1, 1, 1, sheet.getLastColumn()).getValues()[0].map(String);
+  COLUMNS.forEach(([h]) => {
+    if (have.indexOf(h) === -1) {
+      const c = sheet.getLastColumn() + 1;
+      sheet.getRange(1, c).setValue(h).setFontWeight('bold').setBackground('#E8EDFF').setFontColor('#0743A1');
+      have.push(h);
+    }
+  });
   return sheet;
 }
 
