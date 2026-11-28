@@ -4,6 +4,7 @@ Free "register your interest" form for **Ambula Sugar Care** (diabetes & pre-dia
 
 ```
 index.html            ← the form (hosted on GitHub Pages)
+assets/i18n.js        ← Hindi, Odia and Bengali translations
 assets/og-sugar-care-1999.jpg ← link-preview image for WhatsApp / social sharing
 assets/abdm-logo.png, assets/nha-logo.png ← partner logos (from ambula.app)
 favicon.*, apple-touch-icon.png ← Ambula favicons
@@ -40,6 +41,14 @@ apps-script/Code.gs   ← paste into the Google Sheet's Apps Script
 ## What the sheet records
 
 One row per registration: date/time (IST), reference (e.g. `ASC-261128-K3QZ`), patient name, mobile (WhatsApp), age group, city/town, health status, how long managing, current medicines, recent sugar/HbA1c report, links to uploaded documents, services wanted, where they heard about us (free text), consent, a **Status** column (starts as `New`) and an empty **Notes** column for the team.
+
+## Languages
+
+The page has an English / हिन्दी / ଓଡ଼ିଆ / বাংলা switcher. Only what people read is translated; answer options are always saved to the sheet in English. Typed answers (name, city, how they heard) are saved exactly as typed.
+
+Direct links that open in a language: add `?lang=hi`, `?lang=or` or `?lang=bn` to the page address, e.g. `https://ambula-sugar-care.github.io/register/?lang=or`. The chosen language is remembered on that phone.
+
+Translations live in `assets/i18n.js`, keyed by the English text on the page. If you change English text in `index.html`, update the same key there.
 
 ## Notes
 
