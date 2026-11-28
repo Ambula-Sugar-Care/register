@@ -38,10 +38,12 @@ apps-script/Code.gs   ← paste into the Google Sheet's Apps Script
 
 **Short link for sharing:** https://tinyurl.com/ambulasugarcare (redirects to the form).
 
-Language short links (open the form already switched):
-- Hindi: https://tinyurl.com/ambulasugarcare-hindi
-- Odia: https://tinyurl.com/ambulasugarcare-odia
-- Bengali: https://tinyurl.com/ambulasugarcare-bangla
+Language short links (open the form in that language, with a preview in that language):
+- Hindi: https://tinyurl.com/ambula-sugarcare-hindi
+- Odia: https://tinyurl.com/ambula-sugarcare-odia
+- Bengali: https://tinyurl.com/ambula-sugarcare-bangla
+
+(Older links tinyurl.com/ambulasugarcare-hindi / -odia / -bangla still open the right language but show the English preview.)
 
 ## What the sheet records
 
