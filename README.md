@@ -1,0 +1,45 @@
+# Ambula Sugar Care – Registration Form
+
+Free "register your interest" form for **Ambula Sugar Care** (diabetes & pre-diabetes care, ₹2,499/month). Responses go to a Google Sheet; uploaded prescriptions/reports go to a Google Drive folder.
+
+```
+index.html            ← the form (hosted on GitHub Pages)
+apps-script/Code.gs   ← paste into the Google Sheet's Apps Script
+```
+
+**Logo:** the form loads the logo from ambula.app. To host your own copy, add `assets/ambula-logo.png`; if both fail it shows an "AMBULA" wordmark.
+
+## 1. Connect the Google Sheet (about 5 minutes)
+
+1. Create a new Google Sheet, for example **Ambula Sugar Care – Registrations**.
+2. In the sheet, open **Extensions → Apps Script**.
+3. Delete the sample code, paste everything from `apps-script/Code.gs`, and click **Save**.
+4. In the function dropdown pick **setup** and click **Run**. Approve the permissions (Sheets + Drive). This creates the `Registrations` tab with headers and the **Ambula Sugar Care – Patient Documents** folder in your Drive.
+5. Click **Deploy → New deployment** → type **Web app**:
+   - Execute as: **Me**
+   - Who has access: **Anyone**
+6. Click **Deploy** and copy the **Web app URL** (ends in `/exec`).
+7. Open `index.html`, find this line near the bottom and paste the URL between the quotes:
+   ```js
+   const SCRIPT_URL = "";
+   ```
+
+> If you change `Code.gs` later, use **Deploy → Manage deployments → Edit → New version** so the URL stays the same.
+
+## 2. Publish on GitHub Pages
+
+1. In the **Ambula-Sugar-Care** organisation, create a public repository (e.g. `register`) and upload `index.html`, `.nojekyll` and the `apps-script` folder.
+2. Go to **Settings → Pages** → Source: **Deploy from a branch** → Branch: `main` / root → **Save**.
+3. After a minute the form is live at `https://ambula-sugar-care.github.io/register/`.
+
+## What the sheet records
+
+One row per registration: date/time (IST), reference (e.g. `ASC-261128-K3QZ`), patient name, mobile (WhatsApp), age group, city/town, health status, how long managing, current medicines, recent sugar/HbA1c report, links to uploaded documents, services wanted, consent, a **Status** column (starts as `New`) and an empty **Notes** column for the team.
+
+## Notes
+
+- Required: patient name, mobile, city/town and consent. All other questions are optional, as in the brief.
+- Uploads: up to 5 files, PDF/JPG/JPEG/PNG, 5 MB each.
+- Until `SCRIPT_URL` is set, the form validates input but shows "Registrations are not open yet" on submit.
+- Query number (+91-8144301610) appears in the footer, the WhatsApp button and error messages. Change it in `index.html` (search for `8144301610`).
+- This form collects health information and medical documents. Share the sheet and the documents folder only with the care team.

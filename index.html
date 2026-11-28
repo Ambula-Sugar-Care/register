@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ambula Sugar Care – Diabetes Care at ₹2,499/Month</title>
+<meta name="description" content="Monthly diabetologist consultation, weekly dietitian sessions and Diabetes, BP & Cholesterol medicines in one plan for ₹2,499/month. Register your interest free.">
+<meta name="theme-color" content="#0743A1">
+<meta name="format-detection" content="telephone=no">
+<!-- Link previews (WhatsApp, Facebook, LinkedIn, Telegram, X) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ambula Sugar Care">
+<meta property="og:locale" content="en_IN">
+<meta property="og:title" content="Ambula Sugar Care – Complete Diabetes Care at ₹2,499/Month">
+<meta property="og:description" content="Doctor, dietitian and Diabetes/BP/Cholesterol medicines in one monthly plan. Register your interest free – takes 2 minutes.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Ambula Sugar Care – Complete Diabetes Care at ₹2,499/Month">
+<meta name="twitter:description" content="Doctor, dietitian and medicines in one monthly plan. Register free.">
+<link rel="icon" href="https://ambula.app/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+/* Same system as the Ambula careers form: navy → blue gradient, logo red, Inter, pill buttons, light theme like ambula.app. */
+:root{
+  --bg:#F4F6FF; --wash:#E8EDFF; --surface:#FFFFFF; --ink:#1F2937; --muted:#4B5563; --line:#E5E7EB;
+  --navy:#0743A1; --blue:#4F8FFF; --deep:#0A2A5A; --red:#D92A3A; --tint:#EAF1FF; --tint-2:#ECF8FF;
+  --danger:#D92A3A; --ok:#059669; --ok-tint:#E7F7F0;
+  --grad:linear-gradient(90deg,#0743A1,#4F8FFF);
+  --font:"Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--bg);scroll-behavior:smooth;scroll-padding-top:12px}
+body{margin:0;color:var(--ink);font:15px/1.55 var(--font);
+  background:linear-gradient(180deg,var(--wash) 0,var(--tint-2) 380px,var(--bg) 760px);
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));
+  padding-block:max(20px, env(safe-area-inset-top, 0px)) 56px}
+.wrap{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
+h1,h2,h3{text-wrap:balance;margin:0;line-height:1.2;color:var(--ink)}
+p{margin:0}
+a{color:var(--navy)}
+
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 2px}
+.logo-link{display:inline-flex;border-radius:8px}
+.logo-link:focus-visible{outline:3px solid rgba(79,143,255,.45);outline-offset:4px}
+.logo{height:34px;width:auto;display:block}
+.logo-text{font:800 24px/1 var(--font);letter-spacing:.06em;color:var(--deep)}
+.logo-text b{color:var(--red)}
+.tag{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--navy);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 12px;white-space:nowrap}
+
+/* Programme brief */
+.brief{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 10px 30px -18px rgba(7,67,161,.35)}
+.brief-top{padding:24px 24px 22px;display:flex;flex-direction:column;gap:12px}
+.org{font-size:13px;font-weight:600;color:var(--muted)}
+.brief h1{font-size:clamp(26px,5.5vw,36px);font-weight:800}
+.brief h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px}
+.price b{font-size:clamp(30px,7vw,40px);font-weight:800;color:var(--deep);letter-spacing:-.01em}
+.price span{font-size:15px;font-weight:600;color:var(--muted)}
+.lead{color:var(--muted);display:flex;flex-direction:column;gap:8px}
+.lead strong{color:var(--ink)}
+.cta{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;margin-top:4px;font-weight:700;font-size:15px;color:#fff;background:var(--grad);border-radius:50px;padding:0 22px;min-height:46px;text-decoration:none;box-shadow:0 8px 20px -10px rgba(7,67,161,.7)}
+.free{font-size:13px;font-weight:600;color:var(--ok)}
+
+.sec{border-top:1px solid var(--line);padding:20px 24px 22px;display:flex;flex-direction:column;gap:14px}
+.sec h2{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--navy);display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.sec h2 .pill{font-size:13px;letter-spacing:0;text-transform:none;color:#fff;background:var(--red);border-radius:999px;padding:3px 10px}
+.pkg{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:600px){.pkg{grid-template-columns:1fr}}
+.item{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:14px;background:var(--tint);border:1px solid #DCE6FF}
+.item .ic{flex:none;width:28px;height:28px;border-radius:50%;background:var(--ok);color:#fff;display:grid;place-items:center;margin-top:1px}
+.item h3{font-size:15px;font-weight:700;margin-bottom:3px}
+.item p{font-size:13.5px;color:var(--muted)}
+.gains{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 20px}
+@media (max-width:600px){.gains{grid-template-columns:1fr}}
+.gains li{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--ink)}
+.gains svg{flex:none;color:var(--ok);margin-top:3px}
+.motto{background:var(--grad);color:#fff;padding:16px 24px;font-weight:700;font-size:15px;text-align:center;text-wrap:balance}
+.reg{padding:18px 24px 20px;background:var(--ok-tint);border-top:1px solid #CBEBDD;display:flex;flex-direction:column;gap:6px}
+.reg h2{font-size:18px;font-weight:800;color:#065F46}
+.reg p{font-size:14px;color:#1F4D3D}
+
+@media (max-width:480px){
+  .brief-top,.sec,.reg,.motto{padding-left:18px;padding-right:18px}
+  fieldset{padding:18px 16px 20px;border-radius:16px}
+  .brief{border-radius:16px}
+  .cta{align-self:stretch;justify-content:center}
+  .logo{height:28px}
+  button.submit{max-width:none}
+}
+
+/* Form */
+.intro{margin:4px 2px 0;color:var(--muted);font-size:14px}
+form{display:flex;flex-direction:column;gap:18px}
+fieldset{margin:0;border:1px solid var(--line);border-radius:18px;background:var(--surface);padding:22px 24px 24px;display:flex;flex-direction:column;gap:18px;min-width:0}
+legend{float:left;width:100%;padding:0;display:flex;align-items:center;gap:10px;font-size:18px;font-weight:700}
+legend .n{font-size:13px;font-weight:700;color:#fff;background:var(--grad);border-radius:999px;width:28px;height:28px;display:grid;place-items:center;flex:none}
+legend + *{clear:both}
+.hint{margin:0;color:var(--muted);font-size:13.5px;font-weight:400}
+.opt{color:#6B7280;font-weight:400;font-size:13px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.full{grid-column:1/-1}
+@media (max-width:560px){.grid{grid-template-columns:1fr}}
+.field{display:flex;flex-direction:column;gap:7px;min-width:0}
+label,.lbl{font-weight:600;font-size:14px}
+.qn{color:var(--navy);font-weight:700;margin-right:2px}
+.req::after{content:" *";color:var(--danger)}
+input[type=text],input[type=tel]{
+  width:100%;font:inherit;font-size:16px;color:var(--ink);background:#F9FAFB;border:1px solid #D1D5DB;border-radius:10px;padding:10px 12px;min-height:46px}
+input:focus{border-color:var(--blue);background:#fff}
+input:focus-visible,button:focus-visible{outline:3px solid rgba(79,143,255,.45);outline-offset:1px}
+.field.bad input[type=text],.field.bad input[type=tel]{border-color:var(--danger)}
+.err{color:var(--danger);font-size:13px}
+.err:empty{display:none}
+.phone{display:flex;align-items:stretch}
+.phone span{display:grid;place-items:center;padding:0 12px;border:1px solid #D1D5DB;border-right:0;border-radius:10px 0 0 10px;background:#F1F3F7;color:var(--muted);font-weight:600}
+.phone input{border-radius:0 10px 10px 0!important}
+
+.choices{display:flex;flex-wrap:wrap;gap:8px}
+.choices.stack{flex-direction:column;align-items:stretch}
+.choice{display:flex;align-items:center;gap:10px;border:1px solid #D1D5DB;border-radius:12px;padding:10px 14px;cursor:pointer;font-size:14px;background:#F9FAFB;min-height:44px}
+.choices:not(.stack) .choice{border-radius:999px}
+.choice input{accent-color:var(--navy);margin:0;width:18px;height:18px;flex:none}
+.choice:has(input:checked){border-color:var(--navy);background:var(--tint);color:var(--navy);font-weight:600}
+.choice:has(input:focus-visible){outline:3px solid rgba(79,143,255,.45);outline-offset:1px}
+
+.file{border:1.5px dashed #C9D8FF;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px;background:var(--tint)}
+.file ul{margin:0;padding-left:18px;color:var(--muted);font-size:13.5px}
+.file input{font-size:14px}
+.files{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.files li{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13.5px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 6px 6px 12px}
+.files li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.files li small{color:var(--muted);flex:none}
+.files button{font:inherit;font-size:13px;font-weight:600;color:var(--danger);background:none;border:0;cursor:pointer;padding:6px 10px;border-radius:8px;flex:none}
+.files button:hover{background:#FDECEE}
+.decl{display:flex;gap:12px;align-items:flex-start;font-size:14px;font-weight:500;padding:14px;border:1px solid var(--line);border-radius:14px;background:#F9FAFB;cursor:pointer}
+.decl input{width:20px;height:20px;margin-top:1px;accent-color:var(--navy);flex:none}
+.decl span{display:flex;flex-direction:column;gap:8px}
+.field.bad .decl{border-color:var(--danger)}
+
+.actions{display:flex;flex-direction:column;gap:10px;align-items:center}
+button.submit{font:700 17px/1 var(--font);color:#fff;background:var(--grad);border:0;border-radius:50px;padding:16px 40px;cursor:pointer;min-height:54px;width:100%;max-width:360px;box-shadow:0 10px 24px -12px rgba(7,67,161,.7)}
+button.submit:hover{filter:brightness(1.08)}
+button.submit[disabled]{opacity:.6;cursor:progress}
+.status{font-size:14px;text-align:center;color:var(--muted);margin:0}
+.status.error{color:var(--danger)}
+
+[hidden]{display:none!important}
+.done{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:32px 24px;display:flex;flex-direction:column;gap:12px;text-align:center;align-items:center}
+.done .tick{width:54px;height:54px;border-radius:50%;background:#D1FAE5;display:grid;place-items:center;color:var(--ok)}
+.done h2{font-size:24px;font-weight:800}
+.done .m{color:var(--muted)}
+.done .sign{font-weight:700;color:var(--deep)}
+.done .motto2{font-weight:600;color:var(--navy);text-wrap:balance}
+.ref{font:600 15px/1 ui-monospace, Menlo, monospace;padding:8px 12px;border-radius:8px;background:var(--tint);color:var(--navy)}
+footer{display:flex;flex-direction:column;gap:4px;text-align:center;color:var(--muted);font-size:13px}
+footer a{font-weight:600;text-decoration:none}
+footer .wa-btn{align-self:center;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 22px;margin-bottom:8px;border-radius:50px;background:#1DA851;color:#fff;font-size:15px;font-weight:700;box-shadow:0 4px 14px rgba(37,211,102,.3)}
+footer .wa-btn:hover{background:#168F44}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <a class="logo-link" href="https://ambula.app" target="_blank" rel="noopener" title="Visit ambula.app">
+      <img class="logo" src="assets/ambula-logo.png" alt="Ambula – visit ambula.app" onerror="this.onerror=null;this.src='https://ambula.app/assets/logo-fde743f5.png';this.addEventListener('error',()=>{this.replaceWith(Object.assign(document.createElement('span'),{className:'logo-text',innerHTML:'A<b>M</b>BULA'}))},{once:true})">
+    </a>
+    <span class="tag">Sugar Care</span>
+  </div>
+
+  <header class="brief">
+    <div class="brief-top">
+      <div class="org">Ambula Sugar Care · Ambula Healthcare Pvt Ltd</div>
+      <h1>Complete Diabetes &amp; Pre-Diabetes Care – <span>Just ₹2,499/Month</span></h1>
+      <div class="lead">
+        <p><strong>Take control of your sugar levels with comprehensive healthcare support from Ambula!</strong></p>
+        <p>Managing diabetes requires more than just medicines. It needs regular medical supervision, the right nutrition and continuous care.</p>
+        <p>With Ambula Sugar Care, get your essential diabetes management services together under one affordable monthly subscription.</p>
+      </div>
+      <a class="cta" href="#app">Register your interest – Free
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+    </div>
+
+    <section class="sec" aria-labelledby="pkg-h">
+      <h2 id="pkg-h">Your monthly care package <span class="pill">₹2,499 only</span></h2>
+      <div class="pkg">
+        <div class="item"><span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          <div><h3>Monthly Diabetologist Consultation</h3><p>Personalised consultation and medical guidance from a qualified diabetologist.</p></div></div>
+        <div class="item"><span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          <div><h3>Weekly Dietitian Consultation</h3><p>Four consultations every month with a dietitian/diet coach, including personalised diet and nutrition guidance.</p></div></div>
+        <div class="item"><span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          <div><h3>Diabetes Medicines Included</h3><p>Prescribed medicines for Diabetes, Blood Pressure (BP) and Cholesterol included in your monthly package at no additional cost.</p></div></div>
+        <div class="item"><span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          <div><h3>Regular Health Guidance</h3><p>Ongoing support to monitor your health progress and manage your diabetes effectively.</p></div></div>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="gain-h">
+      <h2 id="gain-h">What you can achieve with Ambula Sugar Care</h2>
+      <ul class="gains">
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Better blood sugar management through regular medical supervision.</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Improved understanding of your HbA1c and blood sugar levels.</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Personalised diet and nutrition guidance suited to your lifestyle.</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Convenient access to regular doctor and dietitian consultations.</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Coordinated management of Diabetes, BP and Cholesterol.</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Greater convenience with consultations and eligible prescribed medicines under one monthly plan.</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Consistent support towards healthier long-term living.</li>
+      </ul>
+    </section>
+
+    <div class="motto">One monthly subscription. One comprehensive care plan. Better management of your health.</div>
+
+    <div class="reg">
+      <h2>Register Your Interest – Absolutely FREE!</h2>
+      <p>Fill out this short form to register for Ambula Sugar Care. Our team will contact you with further details and guide you through the enrolment process.</p>
+      <p>There is no registration fee or payment required to submit this form. Your monthly subscription begins only after you choose to enrol.</p>
+    </div>
+  </header>
+
+  <p class="intro">Takes about 2 minutes. Fields marked <span style="color:var(--danger)">*</span> are required.</p>
+
+  <form id="app" novalidate>
+    <fieldset>
+      <legend><span class="n">1</span>Patient information</legend>
+      <div class="grid">
+        <div class="field full"><label for="fullName" class="req"><span class="qn">1.</span> Full name of patient</label>
+          <input type="text" id="fullName" name="fullName" autocomplete="name" required><span class="err"></span></div>
+        <div class="field"><label for="mobile" class="req"><span class="qn">2.</span> Mobile number (WhatsApp number)</label>
+          <div class="phone"><span>+91</span><input type="tel" id="mobile" name="mobile" inputmode="numeric" maxlength="10" placeholder="10-digit number" autocomplete="tel-national" required></div><span class="err"></span></div>
+        <div class="field"><label for="city" class="req"><span class="qn">4.</span> City / Town</label>
+          <input type="text" id="city" name="city" autocomplete="address-level2" required><span class="err"></span></div>
+        <div class="field full"><span class="lbl" id="ageGroup-l"><span class="qn">3.</span> Age group</span>
+          <div class="choices" role="radiogroup" aria-labelledby="ageGroup-l" id="ageGroup"></div></div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend><span class="n">2</span>Your diabetes &amp; health profile</legend>
+      <div class="field"><span class="lbl" id="healthStatus-l"><span class="qn">5.</span> What is your current health status?</span>
+        <div class="choices stack" role="radiogroup" aria-labelledby="healthStatus-l" id="healthStatus"></div></div>
+      <div class="field"><span class="lbl" id="duration-l"><span class="qn">6.</span> How long have you been managing Diabetes / Pre-Diabetes?</span>
+        <div class="choices stack" role="radiogroup" aria-labelledby="duration-l" id="duration"></div></div>
+      <div class="field"><span class="lbl" id="medicines-l"><span class="qn">7.</span> Are you currently taking any of the following medicines?</span>
+        <span class="hint">Select all that apply.</span>
+        <div class="choices stack" role="group" aria-labelledby="medicines-l" id="medicines"></div></div>
+      <div class="field"><span class="lbl" id="recentReport-l"><span class="qn">8.</span> Do you have any recent blood sugar or HbA1c test reports?</span>
+        <div class="choices stack" role="radiogroup" aria-labelledby="recentReport-l" id="recentReport"></div></div>
+    </fieldset>
+
+    <fieldset>
+      <legend><span class="n">3</span>Your medical documents</legend>
+      <div class="field">
+        <label for="docs" class="file">
+          <span class="lbl"><span class="qn">9.</span> Upload your latest prescription, medication list or medical reports <span class="opt">(optional)</span></span>
+          <span class="hint">You can upload any relevant document to help our medical team understand your current health requirements. Accepted documents:</span>
+          <ul>
+            <li>Current doctor's prescription</li>
+            <li>List of regular medicines</li>
+            <li>HbA1c report</li>
+            <li>Fasting / Post-meal Blood Sugar report</li>
+            <li>Other Diabetes-related medical reports</li>
+          </ul>
+          <span class="hint">PDF, JPG, JPEG or PNG. You may upload up to 5 files, 5 MB each. Please make sure the documents are clear and readable.</span>
+          <input type="file" id="docs" name="docs" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png" multiple>
+        </label>
+        <ul class="files" id="fileList"></ul>
+        <span class="err" data-for="docs"></span>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend><span class="n">4</span>Your care requirements</legend>
+      <div class="field"><span class="lbl" id="services-l"><span class="qn">10.</span> Which of the following services would be most beneficial for you?</span>
+        <span class="hint">Select all that apply.</span>
+        <div class="choices stack" role="group" aria-labelledby="services-l" id="services"></div></div>
+    </fieldset>
+
+    <fieldset>
+      <legend><span class="n">5</span>Consent &amp; authorisation</legend>
+      <div class="field">
+        <span class="lbl req"><span class="qn">11.</span> Consent &amp; authorisation</span>
+        <label class="decl"><input type="checkbox" id="consent" name="consent" required>
+          <span><span>I voluntarily agree to share my contact details and the medical documents provided in this form with Ambula Healthcare Pvt Ltd for the purpose of understanding my healthcare requirements and facilitating enrolment in Ambula Sugar Care. I authorise Ambula's team to contact me through phone calls or WhatsApp regarding the programme.</span>
+          <span>I understand that submitting this form is free of cost and does not constitute paid enrolment or a medical consultation.</span></span></label>
+        <span class="err" data-for="consent"></span>
+      </div>
+    </fieldset>
+
+    <div class="actions">
+      <button type="submit" class="submit" id="submitBtn">Register for Free</button>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+    </div>
+  </form>
+
+  <section class="done" id="done" hidden>
+    <div class="tick"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+    <h2>Thank You for Choosing Ambula!</h2>
+    <p class="m">Thank you, <span id="doneName"></span>. Our team will contact you on WhatsApp or by phone with further details and guide you through enrolment.</p>
+    <span class="ref" id="doneRef"></span>
+    <p class="m">Your health deserves consistent care, not occasional attention.</p>
+    <p class="motto2">Ambula Sugar Care – Your Doctor. Your Dietitian. Your Medicines. One Monthly Plan.<br>Only ₹2,499/Month</p>
+    <p class="sign">Team Ambula Healthcare Pvt Ltd</p>
+  </section>
+
+  <footer>
+    <a class="wa-btn" href="https://wa.me/918144301610?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20Ambula%20Sugar%20Care." target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>Chat on WhatsApp</a>
+    <span>Queries: <a href="tel:+918144301610">+91-8144301610</a></span>
+    <span>© Ambula Healthcare Pvt Ltd · <a href="https://ambula.app" target="_blank" rel="noopener">ambula.app</a></span>
+  </footer>
+</div>
+
+<script>
+/* ===== CONFIG: paste your Google Apps Script Web App URL here (see README) ===== */
+const SCRIPT_URL = "";
+/* =============================================================================== */
+const HELP_PHONE = "+91-8144301610";
+
+const OPTIONS = {
+  ageGroup: { type:"radio", list:["Below 18 years","18–30 years","31–40 years","41–50 years","51–60 years","Above 60 years"] },
+  healthStatus: { type:"radio", list:["Type 2 Diabetes","Type 1 Diabetes","Pre-Diabetic","High Blood Sugar / Recently Diagnosed","Other / Not Sure"] },
+  duration: { type:"radio", list:["Recently diagnosed (Less than 1 year)","1–3 years","3–5 years","More than 5 years"] },
+  medicines: { type:"checkbox", list:["Diabetes tablets","Insulin injections","Blood Pressure medicines","Cholesterol medicines","Other regular medicines","Currently not taking any medicines"] },
+  recentReport: { type:"radio", list:["Yes, tested within the last 3 months","Yes, tested within the last 6 months","Yes, but more than 6 months ago","No, I need help getting tested"] },
+  services: { type:"checkbox", list:["Regular consultation with a Diabetologist","Weekly personalised diet and nutrition guidance","Diabetes medicines","BP and Cholesterol medicines","Regular health monitoring and follow-ups","Guidance on exercise, lifestyle and weight management","Comprehensive support for managing Diabetes"] }
+};
+for (const [name, {type, list}] of Object.entries(OPTIONS)) {
+  document.getElementById(name).innerHTML = list.map((s,i) =>
+    `<label class="choice"><input type="${type}" name="${name}" id="${name}-${i}" value="${s}"><span>${s}</span></label>`).join("");
+}
+
+const form = document.getElementById("app");
+
+/* "Currently not taking any medicines" clears the other medicine boxes, and the other way round. */
+const NONE_MED = "Currently not taking any medicines";
+form.querySelectorAll('input[name="medicines"]').forEach(cb => cb.addEventListener("change", () => {
+  if (!cb.checked) return;
+  form.querySelectorAll('input[name="medicines"]').forEach(o => {
+    if (o !== cb && (cb.value === NONE_MED || o.value === NONE_MED)) o.checked = false;
+  });
+}));
+
+/* ---------- Files ---------- */
+const MAX_FILES = 5, MAX_FILE_MB = 5, OK_EXT = /\.(pdf|jpe?g|png)$/i;
+const fileInput = document.getElementById("docs"), fileListEl = document.getElementById("fileList");
+let files = [];
+const fmtSize = b => b < 1048576 ? Math.max(1, Math.round(b/1024)) + " KB" : (b/1048576).toFixed(1) + " MB";
+function renderFiles(){
+  fileListEl.innerHTML = "";
+  files.forEach((f, i) => {
+    const li = document.createElement("li");
+    li.innerHTML = `<span></span><small>${fmtSize(f.size)}</small><button type="button">Remove</button>`;
+    li.querySelector("span").textContent = f.name;
+    li.querySelector("button").setAttribute("aria-label", "Remove " + f.name);
+    li.querySelector("button").addEventListener("click", () => { files.splice(i,1); renderFiles(); clearErr("docs"); });
+    fileListEl.appendChild(li);
+  });
+}
+fileInput.addEventListener("change", () => {
+  const msgs = [];
+  for (const f of fileInput.files) {
+    if (!OK_EXT.test(f.name)) { msgs.push(`${f.name}: only PDF, JPG, JPEG or PNG files are accepted.`); continue; }
+    if (f.size > MAX_FILE_MB*1048576) { msgs.push(`${f.name} is ${fmtSize(f.size)}. Each file must be under ${MAX_FILE_MB} MB.`); continue; }
+    if (files.some(x => x.name === f.name && x.size === f.size)) continue;
+    if (files.length >= MAX_FILES) { msgs.push(`You can upload up to ${MAX_FILES} files.`); break; }
+    files.push(f);
+  }
+  fileInput.value = "";
+  renderFiles();
+  setNamedErr("docs", msgs.join(" "));
+});
+
+/* ---------- Validation ---------- */
+function setErr(input, msg){ const f = input.closest(".field"); if(!f) return; f.classList.toggle("bad", !!msg); const e = f.querySelector(".err:not([data-for])"); if(e) e.textContent = msg || ""; }
+function clearErr(name){ const e = form.querySelector(`.err[data-for="${name}"]`); if(e) e.textContent = ""; const f = e && e.closest(".field"); if(f) f.classList.remove("bad"); }
+function setNamedErr(name,msg){ const e = form.querySelector(`.err[data-for="${name}"]`); if(e) e.textContent = msg; }
+
+function validate(){
+  let first = null;
+  const flag = (el, msg) => { setErr(el, msg); if(msg && !first) first = el; };
+  flag(form.fullName, form.fullName.value.trim().length >= 2 ? "" : "Please enter the patient's full name.");
+  const m = form.mobile.value;
+  flag(form.mobile, !m ? "Please enter a mobile number." : /^[6-9]\d{9}$/.test(m) ? "" : "Enter a valid 10-digit mobile number.");
+  flag(form.city, form.city.value.trim() ? "" : "Please enter your city or town.");
+  if(!form.consent.checked){ setNamedErr("consent","Please tick this box to register."); form.consent.closest(".field").classList.add("bad"); first = first || form.consent; }
+  else clearErr("consent");
+  if(first){ first.scrollIntoView({behavior:"smooth", block:"center"}); first.focus({preventScroll:true}); }
+  return !first;
+}
+form.addEventListener("input", e => { if(e.target.closest(".field.bad") && e.target.type !== "checkbox") setErr(e.target, ""); });
+form.consent.addEventListener("change", () => clearErr("consent"));
+form.mobile.addEventListener("input", () => {
+  let v = form.mobile.value.replace(/\D/g, "");
+  if (v.length > 10 && v.startsWith("91")) v = v.slice(2);
+  form.mobile.value = v.slice(0, 10);
+});
+
+/* ---------- Submit ---------- */
+function refId(){
+  const d = new Date(), p = n => String(n).padStart(2,"0");
+  return `ASC-${String(d.getFullYear()).slice(2)}${p(d.getMonth()+1)}${p(d.getDate())}-${Math.random().toString(36).slice(2,6).toUpperCase()}`;
+}
+function readFile(file){
+  return new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(String(r.result).split(",")[1]); r.onerror = rej; r.readAsDataURL(file); });
+}
+function mimeOf(f){
+  if (f.type) return f.type;
+  return /\.pdf$/i.test(f.name) ? "application/pdf" : /\.png$/i.test(f.name) ? "image/png" : "image/jpeg";
+}
+
+const statusEl = document.getElementById("status"), btn = document.getElementById("submitBtn");
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  statusEl.className = "status"; statusEl.textContent = "";
+  if(!validate()){ statusEl.className = "status error"; statusEl.textContent = "Some fields need attention. Check the fields marked in red."; return; }
+  if(!SCRIPT_URL){ statusEl.className = "status error"; statusEl.textContent = `Registrations are not open yet. For queries, call or WhatsApp ${HELP_PHONE}.`; return; }
+
+  btn.disabled = true; btn.textContent = files.length ? "Uploading documents…" : "Submitting…";
+  const fd = new FormData(form);
+  const t = k => (fd.get(k) || "").trim();
+  const data = {
+    ref: refId(),
+    fullName: t("fullName"), mobile: t("mobile"), ageGroup: t("ageGroup"), city: t("city"),
+    healthStatus: t("healthStatus"), duration: t("duration"),
+    medicines: fd.getAll("medicines").join(", "),
+    recentReport: t("recentReport"),
+    services: fd.getAll("services").join(", "),
+    consent: form.consent.checked ? "Yes" : "No"
+  };
+  try{
+    data.files = await Promise.all(files.map(async f => ({ name: f.name, type: mimeOf(f), data: await readFile(f) })));
+    const res = await fetch(SCRIPT_URL, { method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"}, body: JSON.stringify(data) });
+    const out = await res.json().catch(() => ({}));
+    if(!res.ok || out.result !== "success") throw new Error(out.error || "Server did not confirm");
+    document.getElementById("doneName").textContent = data.fullName;
+    document.getElementById("doneRef").textContent = "Ref: " + data.ref;
+    form.hidden = true;
+    document.querySelector(".intro").hidden = true;
+    document.getElementById("done").hidden = false;
+    document.getElementById("done").scrollIntoView({behavior:"smooth", block:"start"});
+  }catch(err){
+    statusEl.className = "status error";
+    statusEl.textContent = `We couldn't submit your registration. Check your internet and try again. If this keeps happening, call or WhatsApp ${HELP_PHONE}.`;
+    btn.disabled = false; btn.textContent = "Register for Free";
+  }
+});
+</script>
+</body>
+</html>
