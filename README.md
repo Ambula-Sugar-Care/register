@@ -5,7 +5,7 @@ Free "register your interest" form for **Ambula Sugar Care** (diabetes & pre-dia
 ```
 index.html            ← the form (hosted on GitHub Pages)
 assets/i18n.js        ← Hindi, Odia and Bengali translations
-assets/og-sugar-care-1999.jpg ← link-preview image for WhatsApp / social sharing
+assets/og-sugar-care-launch-1999*.jpg ← link-preview images (English + hi/or/bn)
 assets/abdm-logo.png, assets/nha-logo.png ← partner logos (from ambula.app)
 favicon.*, apple-touch-icon.png ← Ambula favicons
 apps-script/Code.gs   ← paste into the Google Sheet's Apps Script
@@ -68,5 +68,5 @@ Translations live in `assets/i18n.js`, keyed by the English text on the page. If
 - Uploads: up to 5 files, PDF/JPG/JPEG/PNG, 5 MB each.
 - Until `SCRIPT_URL` is set, the form validates input but shows "Registrations are not open yet" on submit.
 - Support email (help@ambula.app) appears in the footer and in error messages. Change it in `index.html` (search for `help@ambula.app`).
-- `assets/og-sugar-care-1999.jpg` is the preview image shown when the link is shared on WhatsApp, Facebook or LinkedIn. If the price or text changes, save the new image under a **new file name** and update the `og:image` / `twitter:image` tags, otherwise WhatsApp keeps showing the old cached preview.
+- `assets/og-sugar-care-launch-1999.jpg` (and `-hi`, `-or`, `-bn`) are the preview images shown when the link is shared on WhatsApp, Facebook or LinkedIn. If the price or text changes, save the new image under a **new file name** and update the `og:image` / `twitter:image` tags, otherwise WhatsApp keeps showing the old cached preview.
 - This form collects health information and medical documents. Share the sheet and the documents folder only with the care team.

@@ -4,6 +4,14 @@
 (function () {
   const DICT = {
 hi: {
+  "Launch offer for early registrations": "जल्दी पंजीकरण करने वालों के लिए लॉन्च ऑफ़र",
+  "Launch offer:": "लॉन्च ऑफ़र:",
+  "₹1,999/Month": "₹1,999/महीना",
+  "Launch offer · Registration is free": "लॉन्च ऑफ़र · पंजीकरण मुफ़्त",
+  "🎉 Launch offer: ₹1,999 instead of ₹2,999": "🎉 लॉन्च ऑफ़र: ₹2,999 की जगह सिर्फ़ ₹1,999",
+  "Is ₹1,999 the regular price?": "क्या ₹1,999 नियमित कीमत है?",
+  "No. ₹1,999/month is a launch offer for people who register early. The regular price is ₹2,999/month. Register now to get the launch offer.": "नहीं। ₹1,999/महीना जल्दी पंजीकरण करने वालों के लिए लॉन्च ऑफ़र है। नियमित कीमत ₹2,999/महीना है। लॉन्च ऑफ़र पाने के लिए अभी पंजीकरण करें।",
+  "Ambula Sugar Care – doctor, dietitian and prescribed Diabetes, BP & Cholesterol medicines in one plan. Launch offer ₹1,999/month (regular ₹2,999). Register free:": "Ambula Sugar Care – डॉक्टर, डाइटिशियन और डायबिटीज़, BP व कोलेस्ट्रॉल की निर्धारित दवाइयाँ, एक ही प्लान में। लॉन्च ऑफ़र ₹1,999/महीना (नियमित ₹2,999)। मुफ़्त पंजीकरण करें:",
   "Language": "भाषा",
   "ABDM Partner": "ABDM पार्टनर",
   "NHA Approved": "NHA द्वारा स्वीकृत",
@@ -152,6 +160,14 @@ hi: {
   "Ambula Sugar Care – doctor, dietitian and prescribed Diabetes, BP & Cholesterol medicines in one plan for ₹1,999/month. Register free:": "Ambula Sugar Care – डॉक्टर, डाइटिशियन और डायबिटीज़, BP व कोलेस्ट्रॉल की निर्धारित दवाइयाँ, एक ही प्लान में सिर्फ़ ₹1,999/महीना। मुफ़्त पंजीकरण करें:"
 },
 or: {
+  "Launch offer for early registrations": "ଶୀଘ୍ର ପଞ୍ଜୀକରଣ କରୁଥିବାଙ୍କ ପାଇଁ ଲଞ୍ଚ ଅଫର୍",
+  "Launch offer:": "ଲଞ୍ଚ ଅଫର୍:",
+  "₹1,999/Month": "₹1,999/ମାସ",
+  "Launch offer · Registration is free": "ଲଞ୍ଚ ଅଫର୍ · ପଞ୍ଜୀକରଣ ମାଗଣା",
+  "🎉 Launch offer: ₹1,999 instead of ₹2,999": "🎉 ଲଞ୍ଚ ଅଫର୍: ₹2,999 ବଦଳରେ ମାତ୍ର ₹1,999",
+  "Is ₹1,999 the regular price?": "₹1,999 କ'ଣ ନିୟମିତ ମୂଲ୍ୟ?",
+  "No. ₹1,999/month is a launch offer for people who register early. The regular price is ₹2,999/month. Register now to get the launch offer.": "ନା। ₹1,999/ମାସ ଶୀଘ୍ର ପଞ୍ଜୀକରଣ କରୁଥିବାଙ୍କ ପାଇଁ ଲଞ୍ଚ ଅଫର୍। ନିୟମିତ ମୂଲ୍ୟ ₹2,999/ମାସ। ଲଞ୍ଚ ଅଫର୍ ପାଇବାକୁ ଏବେ ପଞ୍ଜୀକରଣ କରନ୍ତୁ।",
+  "Ambula Sugar Care – doctor, dietitian and prescribed Diabetes, BP & Cholesterol medicines in one plan. Launch offer ₹1,999/month (regular ₹2,999). Register free:": "Ambula Sugar Care – ଡାକ୍ତର, ଡାଏଟିସିଆନ୍ ଓ ମଧୁମେହ, BP ଓ କୋଲେଷ୍ଟେରଲ୍‌ର ନିର୍ଦ୍ଧାରିତ ଔଷଧ, ଗୋଟିଏ ପ୍ଲାନ୍‌ରେ। ଲଞ୍ଚ ଅଫର୍ ₹1,999/ମାସ (ନିୟମିତ ₹2,999)। ମାଗଣାରେ ପଞ୍ଜୀକରଣ କରନ୍ତୁ:",
   "Language": "ଭାଷା",
   "ABDM Partner": "ABDM ପାର୍ଟନର",
   "NHA Approved": "NHA ଦ୍ୱାରା ଅନୁମୋଦିତ",
@@ -300,6 +316,14 @@ or: {
   "Ambula Sugar Care – doctor, dietitian and prescribed Diabetes, BP & Cholesterol medicines in one plan for ₹1,999/month. Register free:": "Ambula Sugar Care – ଡାକ୍ତର, ଡାଏଟିସିଆନ୍ ଓ ମଧୁମେହ, BP ଓ କୋଲେଷ୍ଟେରଲ୍‌ର ନିର୍ଦ୍ଧାରିତ ଔଷଧ, ଗୋଟିଏ ପ୍ଲାନ୍‌ରେ ମାତ୍ର ₹1,999/ମାସ। ମାଗଣାରେ ପଞ୍ଜୀକରଣ କରନ୍ତୁ:"
 },
 bn: {
+  "Launch offer for early registrations": "আগে রেজিস্টার করলে লঞ্চ অফার",
+  "Launch offer:": "লঞ্চ অফার:",
+  "₹1,999/Month": "₹1,999/মাস",
+  "Launch offer · Registration is free": "লঞ্চ অফার · রেজিস্ট্রেশন বিনামূল্যে",
+  "🎉 Launch offer: ₹1,999 instead of ₹2,999": "🎉 লঞ্চ অফার: ₹2,999-এর বদলে মাত্র ₹1,999",
+  "Is ₹1,999 the regular price?": "₹1,999 কি নিয়মিত দাম?",
+  "No. ₹1,999/month is a launch offer for people who register early. The regular price is ₹2,999/month. Register now to get the launch offer.": "না। ₹1,999/মাস আগে রেজিস্টার করা ব্যক্তিদের জন্য লঞ্চ অফার। নিয়মিত দাম ₹2,999/মাস। লঞ্চ অফার পেতে এখনই রেজিস্টার করুন।",
+  "Ambula Sugar Care – doctor, dietitian and prescribed Diabetes, BP & Cholesterol medicines in one plan. Launch offer ₹1,999/month (regular ₹2,999). Register free:": "Ambula Sugar Care – ডাক্তার, ডায়েটিশিয়ান এবং ডায়াবেটিস, BP ও কোলেস্টেরলের নির্ধারিত ওষুধ, একটি প্ল্যানে। লঞ্চ অফার ₹1,999/মাস (নিয়মিত ₹2,999)। বিনামূল্যে রেজিস্টার করুন:",
   "Language": "ভাষা",
   "ABDM Partner": "ABDM পার্টনার",
   "NHA Approved": "NHA অনুমোদিত",
