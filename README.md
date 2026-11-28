@@ -38,6 +38,11 @@ apps-script/Code.gs   ← paste into the Google Sheet's Apps Script
 
 **Short link for sharing:** https://tinyurl.com/ambulasugarcare (redirects to the form).
 
+Language short links (open the form already switched):
+- Hindi: https://tinyurl.com/ambulasugarcare-hindi
+- Odia: https://tinyurl.com/ambulasugarcare-odia
+- Bengali: https://tinyurl.com/ambulasugarcare-bangla
+
 ## What the sheet records
 
 One row per registration: date/time (IST), reference (e.g. `ASC-261128-K3QZ`), patient name, mobile (WhatsApp), age group, city/town, health status, how long managing, current medicines, recent sugar/HbA1c report, links to uploaded documents, services wanted, where they heard about us (free text), consent, a **Status** column (starts as `New`) and an empty **Notes** column for the team.
