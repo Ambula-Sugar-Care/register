@@ -498,6 +498,8 @@ bn: {
   function initialLang() {
     const q = new URLSearchParams(location.search).get("lang");
     if (q && LANGS.includes(q)) return q;
+    const page = document.documentElement.dataset.pageLang;   /* set on /hi/, /or/, /bn/ pages */
+    if (page && LANGS.includes(page)) return page;
     try { const s = localStorage.getItem("asc-lang"); if (s && LANGS.includes(s)) return s; } catch (_) {}
     return "en";
   }

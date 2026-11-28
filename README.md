@@ -51,7 +51,12 @@ One row per registration: date/time (IST), reference (e.g. `ASC-261128-K3QZ`), p
 
 The page has an English / हिन्दी / ଓଡ଼ିଆ / বাংলা switcher. Only what people read is translated; answer options are always saved to the sheet in English. Typed answers (name, city, how they heard) are saved exactly as typed.
 
-Direct links that open in a language: add `?lang=hi`, `?lang=or` or `?lang=bn` to the page address, e.g. `https://ambula-sugar-care.github.io/register/?lang=or`. The chosen language is remembered on that phone.
+Language pages, each with its own WhatsApp / social preview (title, description and image in that language):
+- Hindi: `https://ambula-sugar-care.github.io/register/hi/`
+- Odia: `https://ambula-sugar-care.github.io/register/or/`
+- Bengali: `https://ambula-sugar-care.github.io/register/bn/`
+
+These are generated from `index.html` by `python3 tools/build_lang_pages.py` – **rerun it after every change to `index.html`** and commit the `hi/`, `or/`, `bn/` folders. (`?lang=hi` etc. also still switches language, but the preview stays English.)
 
 Translations live in `assets/i18n.js`, keyed by the English text on the page. If you change English text in `index.html`, update the same key there.
 
