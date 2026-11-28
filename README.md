@@ -35,6 +35,8 @@ apps-script/Code.gs   ← paste into the Google Sheet's Apps Script
 2. Go to **Settings → Pages** → Source: **Deploy from a branch** → Branch: `main` / root → **Save**.
 3. After a minute the form is live at `https://ambula-sugar-care.github.io/register/`.
 
+**Short link for sharing:** https://tinyurl.com/ambulasugarcare (redirects to the form).
+
 ## What the sheet records
 
 One row per registration: date/time (IST), reference (e.g. `ASC-261128-K3QZ`), patient name, mobile (WhatsApp), age group, city/town, health status, how long managing, current medicines, recent sugar/HbA1c report, links to uploaded documents, services wanted, where they heard about us (free text), consent, a **Status** column (starts as `New`) and an empty **Notes** column for the team.
