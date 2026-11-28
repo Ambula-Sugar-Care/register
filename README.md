@@ -42,6 +42,6 @@ One row per registration: date/time (IST), reference (e.g. `ASC-261128-K3QZ`), p
 - Required: patient name, mobile, city/town and consent. All other questions are optional, as in the brief.
 - Uploads: up to 5 files, PDF/JPG/JPEG/PNG, 5 MB each.
 - Until `SCRIPT_URL` is set, the form validates input but shows "Registrations are not open yet" on submit.
-- Support email (care@ambula.app) appears in the footer and in error messages. Change it in `index.html` (search for `care@ambula.app`).
+- Support email (help@ambula.app) appears in the footer and in error messages. Change it in `index.html` (search for `help@ambula.app`).
 - `assets/og-image.jpg` is the preview image shown when the link is shared on WhatsApp, Facebook or LinkedIn.
 - This form collects health information and medical documents. Share the sheet and the documents folder only with the care team.
