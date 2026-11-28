@@ -4,6 +4,7 @@ Free "register your interest" form for **Ambula Sugar Care** (diabetes & pre-dia
 
 ```
 index.html            ← the form (hosted on GitHub Pages)
+assets/og-image.jpg   ← link-preview image for WhatsApp / social sharing
 apps-script/Code.gs   ← paste into the Google Sheet's Apps Script
 ```
 
@@ -34,12 +35,13 @@ apps-script/Code.gs   ← paste into the Google Sheet's Apps Script
 
 ## What the sheet records
 
-One row per registration: date/time (IST), reference (e.g. `ASC-261128-K3QZ`), patient name, mobile (WhatsApp), age group, city/town, health status, how long managing, current medicines, recent sugar/HbA1c report, links to uploaded documents, services wanted, where they heard about us (with their own text when they pick "Other"), consent, a **Status** column (starts as `New`) and an empty **Notes** column for the team.
+One row per registration: date/time (IST), reference (e.g. `ASC-261128-K3QZ`), patient name, mobile (WhatsApp), age group, city/town, health status, how long managing, current medicines, recent sugar/HbA1c report, links to uploaded documents, services wanted, where they heard about us (free text), consent, a **Status** column (starts as `New`) and an empty **Notes** column for the team.
 
 ## Notes
 
 - Required: patient name, mobile, city/town and consent. All other questions are optional, as in the brief.
 - Uploads: up to 5 files, PDF/JPG/JPEG/PNG, 5 MB each.
 - Until `SCRIPT_URL` is set, the form validates input but shows "Registrations are not open yet" on submit.
-- Query number (+91-8144301610) appears in the footer, the WhatsApp button and error messages. Change it in `index.html` (search for `8144301610`).
+- Support email (care@ambula.app) appears in the footer and in error messages. Change it in `index.html` (search for `care@ambula.app`).
+- `assets/og-image.jpg` is the preview image shown when the link is shared on WhatsApp, Facebook or LinkedIn.
 - This form collects health information and medical documents. Share the sheet and the documents folder only with the care team.
